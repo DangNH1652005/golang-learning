@@ -1,0 +1,91 @@
+# =========================
+# Go
+# =========================
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Test coverage
+*.out
+coverage.out
+coverage.html
+
+# Go workspace
+go.work.sum
+
+# Vendor (bỏ comment nếu KHÔNG muốn commit vendor)
+# vendor/
+
+# Build output
+bin/
+build/
+dist/
+
+# =========================
+# Environment
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+
+# =========================
+# IDE
+# =========================
+
+# VS Code
+.vscode/
+
+# GoLand / IntelliJ
+.idea/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary
+# =========================
+
+tmp/
+temp/
+
+# =========================
+# Air (Live Reload)
+# =========================
+
+.air/
+
+# =========================
+# Delve Debugger
+# =========================
+
+__debug_bin
+
+# =========================
+# Generated files
+# =========================
+
+*.coverprofile
